@@ -13,8 +13,6 @@ O script utiliza a biblioteca nativa `socket` para testar conexões TCP em porta
 ## 📋 Demonstração de Uso
 Quando executado, o script solicita um IP/Host e faz a varredura automática:
 
-*(DICA EXTRA: Se quiser, pode simplesmente arrastar o print daquela tela preta com o resultado do teste diretamente para dentro deste editor de texto! O GitHub vai gerar um código de imagem automaticamente e o print vai aparecer fixado aqui para as pessoas verem o seu programa a funcionar de verdade).*
-
 ## 🧠 Aprendizados Coletados
 * Conceitos fundamentais de redes e funcionamento de portas TCP.
 * Diferença prática entre as fases de Recon, Enumeração e Exploração em um Pentest.
